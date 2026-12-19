@@ -3,7 +3,7 @@ from collections.abc import Generator
 switches = ["A", "B", "C"]
 
 
-def generate_states(n: int) -> Generator[list[int], None, None]:
+def generate_states(n: int) -> Generator[list[int]]:
     if n == 0:
         yield []
     else:
